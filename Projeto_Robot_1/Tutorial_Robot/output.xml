@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.14.2 on win32)" generated="2026-01-15T15:40:51.564028" rpa="false" schemaversion="5">
+<suite id="s1" name="Form" source="C:\Users\Vericoders\Desktop\Projetos Robot\Tutorial_Robot\form.robot">
+<test id="s1-t1" name="Cenário 1: Preencher formulário" line="80">
+<kw name="Abrir navegador e acessar o site">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-01-15T15:40:51.837992" level="INFO">Opening browser 'Chrome' to base url 'https://demoqa.com/automation-practice-form'.</msg>
+<msg time="2026-01-15T15:40:51.956287" level="WARN">The chromedriver version (143.0.7499.192) detected in PATH at C:\Users\Vericoders\AppData\Local\Python\pythoncore-3.14-64\Scripts\chromedriver.exe might not be compatible with the detected chrome version (144.0.7559.60); currently, chromedriver 144.0.7559.31 is recommended for chrome 144.*, so it is advised to delete the driver in PATH and retry</msg>
+<arg>https://demoqa.com/automation-practice-form</arg>
+<arg>Chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-01-15T15:40:51.837781" elapsed="67.712777"/>
+</kw>
+<status status="PASS" start="2026-01-15T15:40:51.837108" elapsed="67.713967"/>
+</kw>
+<kw name="Remover Anuncios">
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2026-01-15T15:41:59.554482" level="INFO">Executing JavaScript:
+document.querySelectorAll("iframe[src*='googlesyndication'], div[id^='google_ads']").forEach(e =&gt; e.remove());
+Without any arguments.</msg>
+<arg>document.querySelectorAll(</arg>
+<arg>"iframe[src*='googlesyndication'], div[id^='google_ads']"</arg>
+<arg>).forEach(e =&gt; e.remove());</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2026-01-15T15:41:59.553072" elapsed="0.052213"/>
+</kw>
+<status status="PASS" start="2026-01-15T15:41:59.552146" elapsed="0.053514"/>
+</kw>
+<kw name="Maximizar janela">
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-01-15T15:41:59.607604" elapsed="0.108634"/>
+</kw>
+<status status="PASS" start="2026-01-15T15:41:59.606598" elapsed="0.109819"/>
+</kw>
+<kw name="Preencher campos">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-15T15:41:59.719400" level="INFO">Typing text 'Saul Hudson' into text field 'id:firstName'.</msg>
+<arg>${Input_name}</arg>
+<arg>Saul Hudson</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T15:41:59.718041" elapsed="0.278998"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-15T15:41:59.998202" level="INFO">Typing text 'slash@gunsandroses.com' into text field 'id:userEmail'.</msg>
+<arg>${Input_email}</arg>
+<arg>slash@gunsandroses.com</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T15:41:59.997411" elapsed="0.209091"/>
+</kw>
+<kw name="Selecionar Genero Masculino">
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2026-01-15T15:42:00.208393" level="INFO">Executing JavaScript:
+document.getElementById("gender-radio-1").checked = true;
+Without any arguments.</msg>
+<arg>document.getElementById("gender-radio-1").checked = true;</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2026-01-15T15:42:00.207587" elapsed="0.014112"/>
+</kw>
+<status status="PASS" start="2026-01-15T15:42:00.206983" elapsed="0.014943"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-15T15:42:00.222651" level="INFO">Typing text '55 11 987654321' into text field 'id:userNumber'.</msg>
+<arg>${Input_mobile}</arg>
+<arg>55 11 987654321</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T15:42:00.222177" elapsed="0.222780"/>
+</kw>
+<kw name="Selecionar Birth Date">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-01-15T15:42:00.447181" level="INFO">Clicking element 'id=dateOfBirthInput'.</msg>
+<arg>id=dateOfBirthInput</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T15:42:00.446389" elapsed="0.341040"/>
+</kw>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-01-15T15:42:00.788885" level="INFO">Sending key(s) ('CTRL+A',) to id=dateOfBirthInput element.</msg>
+<msg time="2026-01-15T15:42:01.144638" level="INFO">Pressing special key CONTROL down.</msg>
+<msg time="2026-01-15T15:42:01.144795" level="INFO">Sending key A</msg>
+<msg time="2026-01-15T15:42:01.144881" level="INFO">Releasing special key CONTROL.</msg>
+<arg>id=dateOfBirthInput</arg>
+<arg>CTRL+A</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-01-15T15:42:00.787899" elapsed="0.371102"/>
+</kw>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-01-15T15:42:01.160442" level="INFO">Sending key(s) ('BACKSPACE',) to id=dateOfBirthInput element.</msg>
+<msg time="2026-01-15T15:42:01.474716" level="INFO">Pressing special key BACKSPACE to element.</msg>
+<msg time="2026-01-15T15:42:01.475070" level="INFO">Releasing special key BACKSPACE.</msg>
+<arg>id=dateOfBirthInput</arg>
+<arg>BACKSPACE</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-01-15T15:42:01.159439" elapsed="0.338932"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-15T15:42:01.499161" level="INFO">Typing text '17 Oct 1987' into text field 'id=dateOfBirthInput'.</msg>
+<arg>id=dateOfBirthInput</arg>
+<arg>17 Oct 1987</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T15:42:01.498718" elapsed="0.328045"/>
+</kw>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-01-15T15:42:01.828241" level="INFO">Sending key(s) ('ENTER',) to id=dateOfBirthInput element.</msg>
+<msg time="2026-01-15T15:42:02.132828" level="INFO">Pressing special key ENTER to element.</msg>
+<msg time="2026-01-15T15:42:02.132971" level="INFO">Releasing special key ENTER.</msg>
+<arg>id=dateOfBirthInput</arg>
+<arg>ENTER</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-01-15T15:42:01.827225" elapsed="0.326102"/>
+</kw>
+<status status="PASS" start="2026-01-15T15:42:00.445523" elapsed="1.708024"/>
+</kw>
+<kw name="Selecionar Hobbies">
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2026-01-15T15:42:02.155177" level="INFO">Executing JavaScript:
+document.getElementById("hobbies-checkbox-3").checked = true;
+Without any arguments.</msg>
+<arg>document.getElementById("hobbies-checkbox-3").checked = true;</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2026-01-15T15:42:02.154475" elapsed="0.014460"/>
+</kw>
+<status status="PASS" start="2026-01-15T15:42:02.153842" elapsed="0.015300"/>
+</kw>
+<kw name="Choose File" owner="SeleniumLibrary">
+<msg time="2026-01-15T15:42:02.169856" level="INFO">Sending C:\Users\Vericoders\Desktop\Seu_Madruga.jpg to browser.</msg>
+<arg>${Input_picture}</arg>
+<arg>C:\\Users\\Vericoders\\Desktop\\Seu_Madruga.jpg</arg>
+<doc>Inputs the ``file_path`` into the file input field ``locator``.</doc>
+<status status="PASS" start="2026-01-15T15:42:02.169364" elapsed="0.074277"/>
+</kw>
+<kw name="Selecionar state">
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2026-01-15T15:42:02.245262" level="INFO">Executing JavaScript:
+document.querySelector("#state input").focus();
+Without any arguments.</msg>
+<arg>document.querySelector("#state input").focus();</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2026-01-15T15:42:02.244539" elapsed="0.022985"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-15T15:42:02.268798" level="INFO">Typing text 'NCR' into text field 'css=#state input'.</msg>
+<arg>css=#state input</arg>
+<arg>NCR</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T15:42:02.268267" elapsed="0.144897"/>
+</kw>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-01-15T15:42:02.744778" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-38.png"&gt;&lt;img src="selenium-screenshot-38.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-01-15T15:42:02.745356" level="FAIL">"keys" argument can not be empty.</msg>
+<arg>css=#state input</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="FAIL" start="2026-01-15T15:42:02.413632" elapsed="0.335816">"keys" argument can not be empty.</status>
+</kw>
+<status status="FAIL" start="2026-01-15T15:42:02.244052" elapsed="0.505777">"keys" argument can not be empty.</status>
+</kw>
+<kw name="Selecionar city">
+<status status="NOT RUN" start="2026-01-15T15:42:02.750216" elapsed="0.000077"/>
+</kw>
+<status status="FAIL" start="2026-01-15T15:41:59.717207" elapsed="3.033275">"keys" argument can not be empty.</status>
+</kw>
+<kw name="Clicar em Submit">
+<status status="NOT RUN" start="2026-01-15T15:42:02.751328" elapsed="0.000125"/>
+</kw>
+<kw name="Fechar navegador">
+<status status="NOT RUN" start="2026-01-15T15:42:02.751919" elapsed="0.000066"/>
+</kw>
+<status status="FAIL" start="2026-01-15T15:40:51.836392" elapsed="70.916053">"keys" argument can not be empty.</status>
+</test>
+<status status="FAIL" start="2026-01-15T15:40:51.566425" elapsed="71.187572"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Form" id="s1" pass="0" fail="1" skip="0">Form</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-01-15T15:40:51.956287" level="WARN">The chromedriver version (143.0.7499.192) detected in PATH at C:\Users\Vericoders\AppData\Local\Python\pythoncore-3.14-64\Scripts\chromedriver.exe might not be compatible with the detected chrome version (144.0.7559.60); currently, chromedriver 144.0.7559.31 is recommended for chrome 144.*, so it is advised to delete the driver in PATH and retry</msg>
+</errors>
+</robot>

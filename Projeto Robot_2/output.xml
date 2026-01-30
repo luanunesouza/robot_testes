@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.14.2 on win32)" generated="2026-01-26T17:15:28.152909" rpa="false" schemaversion="5">
+<suite id="s1" name="Travel" source="C:\Users\Vericoders\Desktop\Projetos Robot\Projeto Robot_2\travel.robot">
+<test id="s1-t1" name="TC01 - Reservando passagem de destinos dentro dos EUA na classe econômica" line="153">
+<kw name="Dado que eu acesse o php travels">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-01-26T17:15:28.589465" level="INFO">Opening browser 'chrome' to base url 'https://www.phptravels.net/'.</msg>
+<arg>${URL}</arg>
+<arg>${Browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-01-26T17:15:28.589084" elapsed="2.991003"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-01-26T17:15:31.580410" elapsed="0.056053"/>
+</kw>
+<status status="PASS" start="2026-01-26T17:15:28.588112" elapsed="3.048579"/>
+</kw>
+<kw name="E realize o cadastro">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<msg time="2026-01-26T17:15:42.280823" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-10.png"&gt;&lt;img src="selenium-screenshot-10.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-01-26T17:15:42.281227" level="FAIL">Element '//a[@href="https://www.phptravels.net/signup"]' not visible after 10 seconds.</msg>
+<arg>${A_Signup}</arg>
+<arg>10</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="FAIL" start="2026-01-26T17:15:31.638171" elapsed="10.647234">Element '//a[@href="https://www.phptravels.net/signup"]' not visible after 10 seconds.</status>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${A_Signup}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-01-26T17:15:42.286139" elapsed="0.000117"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Input_PrimeiroNome}</arg>
+<arg>10</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-01-26T17:15:42.286524" elapsed="0.000068"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${Input_PrimeiroNome}</arg>
+<arg>${PrimeiroNome}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-01-26T17:15:42.286902" elapsed="0.000116"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Input_UltimoNome}</arg>
+<arg>10</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-01-26T17:15:42.287423" elapsed="0.000093"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${Input_UltimoNome}</arg>
+<arg>${UltimoNome}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-01-26T17:15:42.287821" elapsed="0.000062"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Input_Telefone}</arg>
+<arg>10</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-01-26T17:15:42.288132" elapsed="0.000068"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${Input_Telefone}</arg>
+<arg>${Telefone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-01-26T17:15:42.288451" elapsed="0.000061"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Input_Email}</arg>
+<arg>10</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-01-26T17:15:42.288739" elapsed="0.000057"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${Input_Email}</arg>
+<arg>${Email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-01-26T17:15:42.289013" elapsed="0.000052"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Input_Senha}</arg>
+<arg>10</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-01-26T17:15:42.289279" elapsed="0.000053"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>${Input_Senha}</arg>
+<arg>${Senha}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-01-26T17:15:42.289532" elapsed="0.000052"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Button_Cookie}</arg>
+<arg>10</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-01-26T17:15:42.289961" elapsed="0.000094"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${Button_Cookie}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-01-26T17:15:42.290407" elapsed="0.000132"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Button_Signup}</arg>
+<arg>10</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-01-26T17:15:42.290860" elapsed="0.000149"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-01-26T17:15:42.291307" elapsed="0.000089"/>
+</kw>
+<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
+<arg>Click Element</arg>
+<arg>${Button_Signup}</arg>
+<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
+<status status="NOT RUN" start="2026-01-26T17:15:42.291978" elapsed="0.000090"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${Button_Signup}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-01-26T17:15:42.292462" elapsed="0.000082"/>
+</kw>
+<status status="FAIL" start="2026-01-26T17:15:31.637471" elapsed="10.655482">Element '//a[@href="https://www.phptravels.net/signup"]' not visible after 10 seconds.</status>
+</kw>
+<kw name="E faça o Login">
+<status status="NOT RUN" start="2026-01-26T17:15:42.293969" elapsed="0.000096"/>
+</kw>
+<kw name="Quando eu realizo uma busca de um vôo ida e volta">
+<status status="NOT RUN" start="2026-01-26T17:15:42.294676" elapsed="0.000098"/>
+</kw>
+<kw name="E saindo de Los Angeles EUA" source_name="E saindo de ${Texto}">
+<status status="NOT RUN" start="2026-01-26T17:15:42.295449" elapsed="0.000088"/>
+</kw>
+<kw name="E fecho o navegador">
+<status status="NOT RUN" start="2026-01-26T17:15:42.295948" elapsed="0.000082"/>
+</kw>
+<status status="FAIL" start="2026-01-26T17:15:28.587040" elapsed="13.709550">Element '//a[@href="https://www.phptravels.net/signup"]' not visible after 10 seconds.</status>
+</test>
+<status status="FAIL" start="2026-01-26T17:15:28.155459" elapsed="14.143224"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Travel" id="s1" pass="0" fail="1" skip="0">Travel</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
